@@ -44,3 +44,7 @@ There's also a feature called "Item Synergy": if you select characters that have
   - Makes the kart not get pushed so easily by others. Especially useful on light karts. Does not affect other stats. Stackable.
 - Power Steering for [kart]
   - Makes the kart steer more easily, losing less speed when turning. Stackable.
+
+## Other
+- Nothing
+  - Nothing to see here. It's a placeholder for future filler items.
