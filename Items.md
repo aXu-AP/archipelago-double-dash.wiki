@@ -1,6 +1,6 @@
 MKDD AP has many items that add custom functionality the game.
 
-# Game progression
+## Game progression
 
 - Trophy
   - The main collectible in this randomizer. Collecting enough trophies (adjustable in the options) unlocks All Cup Tour or finishes the game (depending on the selected goal). Can be obtained by getting gold in different cups on different vehicle classes (50cc, 100cc etc.) or optionally from random locations.
@@ -13,7 +13,7 @@ MKDD AP has many items that add custom functionality the game.
 - Progressive GP Race Skip
   - When you obtain `Progressive GP Race Skip` you can now start grand prix cups from the second (or third) race, skipping the first one. This makes it easier to get locations associated with latter courses, or gold from the cup. Note that getting perfect score on a cup requires you to play all 4 races.
 
-# Item Box Items
+## Item Box Items
 Every character has their own item pool they can get items from. You can see the available items in the character selection screen. Note that having the item unlocked doesn't mean that getting an item is guaranteed. There's still probablities at play, and you won't get golden mushroom at first place, for example.
 There's also a feature called "Item Synergy": if you select characters that have synergy, they share the item pools, meaning both can obtain items from either pool. If the characters have similiar items, you get double chance at that item. The characters that have synergies are the default pairs (Mario & Luigi, Peach & Daisy etc.) and the last 4 characters (Wario, Waluigi, Petey Piranha, King Boo) make for their own group.
 - [item] for Everybody
@@ -27,7 +27,7 @@ There's also a feature called "Item Synergy": if you select characters that have
     - 3 mushrooms
     - 3 mushrooms and a star
 
-# Kart Upgrades
+## Kart Upgrades
 - Progressive Speed Upgrade
   - Makes the top speed of your kart faster. The progression is as follows (percentage of vanilla top speed):
     - 90 % (initial top speed)
