@@ -16,6 +16,7 @@ MKDD AP has many items that add custom functionality the game.
 ## Item Box Items
 Every character has their own item pool they can get items from. You can see the available items in the character selection screen. Note that having the item unlocked doesn't mean that getting an item is guaranteed. There's still probablities at play, and you won't get golden mushroom at first place, for example.
 There's also a feature called "Item Synergy": if you select characters that have synergy, they share the item pools, meaning both can obtain items from either pool. If the characters have similiar items, you get double chance at that item. The characters that have synergies are the default pairs (Mario & Luigi, Peach & Daisy etc.) and the last 4 characters (Wario, Waluigi, Petey Piranha, King Boo) make for their own group.
+For further reading, see [Game Mechanics](https://github.com/aXu-AP/archipelago-double-dash/wiki/Game-Mechanics).
 - [item] for Everybody
   - Adds the [item] for every character's item pool. You can now obtain this item from item boxes in grand prix.
 - [item] for [character]
