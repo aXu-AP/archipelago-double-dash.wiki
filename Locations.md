@@ -107,3 +107,5 @@ Some item boxes will give checks if the option is enabled.
 - Daisy Cruiser - Cargo Area Box
 - Wario Colosseum - Great Jump Box
 - Dino Dino Jungle - Bridge Side Box
+
+Location group: `Item Box`
