@@ -89,3 +89,21 @@ There's also location groups for each course: `Luigi Circuit`, `Peach Beach`, `B
     - Win in Wario Colosseum With Wario
     - Win in Bowser's Castle With Bowser
   - Location group: `Win With Certain Characters`
+
+
+## Item Box Locations
+Some item boxes will give checks if the option is enabled.
+- Luigi Circuit - Chomp Shortcut Box
+  - Only in 100cc and higher
+- Luigi Circuit - Last Curve Shortcut Box
+  - Only in 100cc and higher
+- Peach Beach - Hidden Pipe Box
+- Peach Beach - Beach Jump Box
+- Peach Beach - Fountain Box
+- Mushroom Bridge - Pipe Box
+- Mushroom Bridge - Sidewalk Box
+- Mushroom Bridge - Bridge Box
+  - Climb either side
+- Daisy Cruiser - Cargo Area Box
+- Wario Colosseum - Great Jump Box
+- Dino Dino Jungle - Bridge Side Box
