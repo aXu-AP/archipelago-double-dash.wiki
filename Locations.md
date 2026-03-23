@@ -44,12 +44,12 @@ All Cup Tour has only 1 location:
     - Dry Dry Desert Time Trial in 2:00
     - Mushroom Bridge Time Trial in 1:40
     - Mario Circuit Time Trial in 1:55
-    - Daisy Cruiser Time Trial in 2:00
+    - Daisy Cruiser Time Trial in 2:05
     - Waluigi Stadium Time Trial in 2:10
     - Sherbet Land Time Trial in 1:40
     - Mushroom City Time Trial in 2:00
     - Yoshi Circuit Time Trial in 2:15
-    - DK Mountain Time Trial in 2:20
+    - DK Mountain Time Trial in 2:25
     - Wario Colosseum Time Trial in 2:35
     - Dino Dino Jungle Time Trial in 2:20
     - Bowser's Castle Time Trial in 3:05
