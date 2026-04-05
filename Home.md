@@ -11,6 +11,7 @@ This is the place you can find answers for questions like what locations or item
   - [Cup Related Locations](https://github.com/aXu-AP/archipelago-double-dash/wiki/Locations#cup-related-locations)
   - [Course Related Locations](https://github.com/aXu-AP/archipelago-double-dash/wiki/Locations#course-related-locations)
   - [Combo Locations](https://github.com/aXu-AP/archipelago-double-dash/wiki/Locations#combo-locations)
+  - [Item Box Locations](https://github.com/aXu-AP/archipelago-double-dash/wiki/Locations#item-box-locations)
 - [Game Mechanics](Game-Mechanics)
   - [Item Boxes](https://github.com/aXu-AP/archipelago-double-dash/wiki/Game-Mechanics#item-boxes)
   - [Item Synergy](https://github.com/aXu-AP/archipelago-double-dash/wiki/Game-Mechanics#item-synergy)
