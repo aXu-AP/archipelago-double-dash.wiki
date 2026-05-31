@@ -92,20 +92,211 @@ There's also location groups for each course: `Luigi Circuit`, `Peach Beach`, `B
 
 
 ## Item Box Locations
-Some item boxes will give checks if the option is enabled.
-- Luigi Circuit - Chomp Shortcut Box
-  - Only in 100cc and higher
-- Luigi Circuit - Last Curve Shortcut Box
-  - Only in 100cc and higher
-- Peach Beach - Hidden Pipe Box
-- Peach Beach - Beach Jump Box
-- Peach Beach - Fountain Box
-- Mushroom Bridge - Pipe Box
-- Mushroom Bridge - Sidewalk Box
-- Mushroom Bridge - Bridge Box
-  - Climb either side
-- Daisy Cruiser - Cargo Area Box
-- Wario Colosseum - Great Jump Box
-- Dino Dino Jungle - Bridge Side Box
+Depending of `item_boxes_as_locations` and `add_custom_item_boxes` you get checks from collecting item boxes. Boxes that haven't yet been collected are darker and textureless in appereance to easily identify them.
 
 Location group: `Item Box`
+
+### Luigi Circuit
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| First U-turn | 7 | | |
+| Last Turn | 5 | | |
+| 50cc First Straight | 4 | | |
+| 50cc Second Straight | 4 | | |
+| 100cc Center | 4 | | Requires 100cc or higher |
+| 100cc Chomp Shortcut | 2 | ✔ | Requires 100cc or higher |
+| 100cc Last Turn Shortcut | 2 | ✔ | Requires 100cc or higher |
+
+### Peach Beach
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Hidden Pipe | 1 | ✔ | |
+| First Turn | 5 | | |
+| Beach Jump | 2 | ✔ | |
+| Under Arc | 6 | | |
+| Ramp | 6 | | |
+| Fountain | 2 | ✔ | |
+| Behind Cargo | 1 | ✔ | Custom, replaces Under Arc Box 6 |
+
+### Baby Park
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| First Turn | 7 | | |
+| Second Turn | 7 | | |
+| Outer Edge | 1 | ✔ | Custom, replaces Second Turn Box 1 |
+
+### Dry Dry Desert
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Start | 4 | | |
+| First Turn | 5 | | |
+| Before Sand Pit | 4 | | |
+| After Sand Pit | 4 | | |
+| Between Pokeys | 1 | ✔ | |
+| Sand Hills | 5 | | |
+| Last Pokeys | 4 | | |
+| Sphinx | 1 | ✔ | Custom, replaces Sand Hills Box 3 |
+
+### Mushroom Bridge
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Left Lane | 2 | | Moving boxes |
+| Right Lane | 2 | | Moving boxes |
+| Pipe | 1 | ✔ | |
+| First Tunnel | 3 | | |
+| Sidewalk | 1 | ✔ | |
+| Second Tunnel | 3 | | |
+| Bridge | 3 | | |
+| Bridge Top | 2 | ✔ | |
+| Toad House | 1 | ✔ | Custom, replaces Bridge Box 2 |
+
+### Mario Circuit
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Start | 5 | | |
+| Before Tunnel | 4 | | |
+| Near Goombas | 6 | | |
+
+### Daisy Cruiser
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| First | 5 | | |
+| Dining Hall | 8 | ✔ | |
+| Cargo Hatch | 2 | | |
+| Cargo Area | 1 | ✔ | |
+| Deck | 5 | | |
+
+### Waluigi Stadium
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Start | 4 | | |
+| First Jump | 1 | | |
+| Second Jump | 1 | | |
+| Near Big Puddle | 4 | | |
+| First Piranha | 4 | | |
+| Second Piranha | 4 | | |
+| After Piranhas | 4 | | |
+| Last Jump | 1 | ✔ | |
+| Under Second Jump | 1 | ✔ | Custom, replaces First Piranha Box 4 |
+
+### Sherbet Land
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Start | 4 | | |
+| Tunnel Beginning | 3 | | |
+| Tunnel End | 3 | | |
+| After Tunnel | 3 | | |
+| Before Ice | 5 | | |
+| On Ice | 4 | ✔ | |
+| Under Freezie | 1 | ✔ | Custom, replaces Before Ice Box 5 (hidden under one of the ice blocks) |
+
+### Mushroom City
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Start | 4 | ✔ | |
+| Alley | 1 | ✔ | |
+| First Block | 1 | | Moving box |
+| Outer Route | 2 | | Moving boxes |
+| Crossroad | 1 | | |
+| After City | 4 | | |
+| Ramp | 3 | | |
+| Last Straight Left Lane | 2 | | Moving boxes |
+| Last Straight Right Lane | 3 | | Moving boxes |
+| Mushroom City | 1 | ✔ | Custom, replaces After City Box 4 (hidden in last straight in wrong direction) |
+
+### Yoshi Circuit
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| First Turn | 4 | | |
+| Before Tunnel | 4 | | |
+| After Tunnel | 4 | | |
+| Before U-turn | 4 | | |
+| Tunnel Shortcut | 2 | ✔ | Can be accessed without boost by going in reverse |
+| Last Straight | 5 | | |
+
+### DK Mountain
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Start | 4 | | |
+| Mountain Top | 4 | | |
+| Cliff U-turn | 4 | | |
+| Hairpin Turn | 5 | | |
+| Mountain Top | 1 | ✔ | Custom, replaces Cliff U-turn Box 4 |
+
+### Wario Colosseum
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| First Jump | 1 | | |
+| Second Jump | 1 | | |
+| Before Big Jump | 5 | | |
+| After Spiral | 4 | | |
+| Wide Curve | 5 | | |
+| Before Pit | 4 | | |
+| Pit Left | 2 | | |
+| Pit Jump | 1 | ✔ | |
+| Pit Right | 2 | | |
+| After Pit | 6 | | |
+| Last Jump | 4 | | |
+| Cage Top | 1 | ✔ | Custom, replaces After Pit Box 6 (requires a precise jump to the side of the cage) |
+
+### Dino Dino Jungle
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| First Turn | 4 | | |
+| Over Logs | 2 | ✔ | |
+| Under Dino | 4 | | |
+| Bridge | 2 | ✔ | |
+| Cave | 3 | | |
+| Cave Shortcut | 1 | ✔ | |
+| After Cave | 4 | | |
+| Last Straight | 4 | | |
+
+### Bowser's Castle
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Entrance | 4 | | |
+| Lava Room Left | 2 | | |
+| Lava Room Right | 2 | | |
+| Spinning Fire | 4 | ✔ | |
+| Balcon | 4 | | |
+| Cannon Room First | 3 | | |
+| Cannon Room Second | 3 | | |
+| Behind Start | 1 | ✔ | Custom, replaces Balcon Box 4 (hidden behind the wall right of finish line) |
+
+### Rainbow Road
+| Group name | No. of boxes | Interesting locations | Notes |
+| --- | --- | --- | --- |
+| Downhill | 4 | | |
+| U-turn | 4 | | |
+| Spiral | 4 | | |
+| After Spiral | 4 | | |
+| Big Pipe | 4 | | |
+| Last Jump | 4 | | |
+| Under Jump | 1 | ✔ | Custom, replaces U-turn Box 5 (hidden in the straight in wrong direction) |
+
+## Shortcut Locations
+If `shortcuts_as_locations` is enabled, you get checks from doing shortcuts succesfully. Shortcuts need to be done in timely manner, meaning offroad shortcuts require a boost item (any mushroom, star or in some cases chain chomp).
+For more visual guide on how to complete the checks, see video: https://youtu.be/VCr30a5HEvY
+
+- Dry Dry Desert - Survive Sand Pit
+  - Go through the center of the sand pit and survive.
+  - Requires a star.
+- Dry Dry Desert - Last Sign Shortcut
+  - Go under the "Sunshine Parts" advertisement sign.
+  - Requires a boost item (a single mushroom can do it, but you might end up in offroad).
+- Mushroom Bridge - Toad House Shortcut
+  - Go right after the first tunnel and follow the road.
+  - Requires a boost item.
+- Mario Circuit - Chain Chomp Shortcut
+  - Where the chain chomp is, bypass the first tree on the left side and the chain chomp also.
+  - Requires a boost item.
+- Daisy Cruiser - Pool Shortcut
+  - After going down the first stairs, take a tight turn to the right and go around the pool from the other side.
+  - No item requirements.
+- Waluigi Stadium - Pond Shortcut
+  - After the second jump cut through the mud.
+  - Requires a boost item.
+- (WIP, see later for full list)
+
+Location group: `Shortcut`
+
