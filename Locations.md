@@ -289,14 +289,41 @@ For more visual guide on how to complete the checks, see video: https://youtu.be
   - Requires a boost item.
 - Mario Circuit - Chain Chomp Shortcut
   - Where the chain chomp is, bypass the first tree on the left side and the chain chomp also.
-  - Requires a boost item.
+  - Requires a boost item or chain chomp.
 - Daisy Cruiser - Pool Shortcut
   - After going down the first stairs, take a tight turn to the right and go around the pool from the other side.
   - No item requirements.
 - Waluigi Stadium - Pond Shortcut
   - After the second jump cut through the mud.
   - Requires a boost item.
-- (WIP, see later for full list)
+- Sherbet Land - Last Turn Shortcut
+  - Where the Freezies are, bypass the pillar from the left side through the snow.
+  - No item requirements.
+- Mushroom City - Bridge Shortcut
+  - At the last straight, bypass the bridge by staying right.
+  - Requires a boost item.
+- Yoshi Circuit - Arc Shortcut
+  - At Yoshi's "hand", jump over the moat.
+  - Requires a boost item or chain chomp.
+  - Completeable on 100cc or higher (or 50cc if `faster_50cc_100cc` is enabled).
+- Yoshi Circuit - Tunnel Shortcut
+  - Shortly after the tunnel, jump off the road over a slight grass ramp.
+  - Requires a boost item or chain chomp.
+  - Completeable on 100cc or higher (or 50cc if `faster_50cc_100cc` is enabled).
+- DK Mountain - Hairpin Turn Shortcut
+  - After the cliff section, take a tight turn to the right and fall to the road below.
+  - No item requirements.
+- Dino Dino Jungle - Bridge Shortcut
+  - Take the narrow bridge with boost panels on it.
+  - No item requirements.
+- Dino Dino Jungle - Cave Shortcut
+  - In the cave, use the ramp on the right.
+  - Requires a boost item or chain chomp.
+  - Completeable on 100cc or higher (or 50cc if `faster_50cc_100cc` is enabled).
+- Bowser's Castle - Cannon Room Shortcut
+  - In the room with Bowser shooting fireballs at you, go straight and drop down to the road below.
+  - With slow karts it's easier to stay on the right side of the road and drive straight.
+  - With fast karts it's possible to stay on the left side of the road and start drifting before the jump.
+  - No item requirements.
 
 Location group: `Shortcut`
-
