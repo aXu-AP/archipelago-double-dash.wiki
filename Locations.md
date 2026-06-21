@@ -193,16 +193,16 @@ Location group: `Item Box`
 ### Mushroom City
 | Group name | No. of boxes | Interesting locations | Notes |
 | --- | --- | --- | --- |
-| Start | 4 | ✔ | |
+| Start | 4 | | |
 | Alley | 1 | ✔ | |
 | First Block | 1 | | Moving box |
 | Outer Route | 2 | | Moving boxes |
-| Crossroad | 1 | | |
+| Crossroad | 1 | ✔ | |
 | After City | 4 | | |
 | Ramp | 3 | | |
 | Last Straight Left Lane | 2 | | Moving boxes |
 | Last Straight Right Lane | 3 | | Moving boxes |
-| Mushroom City | 1 | ✔ | Custom, replaces After City Box 4 (hidden in last straight in wrong direction) |
+| Follow Cars | 1 | ✔ | Custom, replaces After City Box 4 (hidden in last straight in wrong direction) |
 
 ### Yoshi Circuit
 | Group name | No. of boxes | Interesting locations | Notes |
